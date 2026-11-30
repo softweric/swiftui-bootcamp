@@ -18,7 +18,7 @@ This repository contains my solutions, checkpoints, and projects from the 100 Da
 
 ## Progress
 
-- [ ] **Checkpoint 1:** Temperature Converter (`Celsius to Fahrenheit`)
+- [x] **Checkpoint 1:** Temperature Converter (`Celsius to Fahrenheit`)
 
 ## Development
 
