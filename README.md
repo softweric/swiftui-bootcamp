@@ -19,7 +19,7 @@ This repository contains my solutions, checkpoints, and projects from the 100 Da
 ## Progress
 
 - [x] **Checkpoint 1:** Temperature Converter (`Celsius to Fahrenheit`)
-- [ ] **Checkpoint 2:** Unique Items Counter (`Arrays`, `Sets`, and `.count`)
+- [x] **Checkpoint 2:** Unique Items Counter (`Arrays`, `Sets`, and `.count`)
 
 ## Development
 
