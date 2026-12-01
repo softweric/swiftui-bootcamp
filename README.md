@@ -19,7 +19,11 @@ This repository contains my solutions, checkpoints, and projects from the 100 Da
 ## Progress
 
 - [x] **Checkpoint 1:** Temperature Converter (`Celsius to Fahrenheit`)
+- [ ] **Checkpoint 2:** Unique Items Counter (`Arrays`, `Sets`, and `.count`)
 
 ## Development
 
 Requires **Xcode** installed on macOS.
+
+```bash
+git clone [https://github.com/softweric/swiftui-bootcamp.git](https://github.com/softweric/swiftui-bootcamp.git)
